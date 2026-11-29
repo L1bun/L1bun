@@ -1,15 +1,12 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a1b27,100:7f5af0&height=220&section=header&text=LIBUN%20GAADE&fontSize=60&fontColor=e0def4&animation=fadeIn&fontAlignY=40&desc=Platform%20%E2%80%A2%20Cloud%20%E2%80%A2%20Automation&descSize=18&descAlignY=62&descColor=a6accd" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a1b27,100:7f5af0&height=220&section=header&text=L1BUN&fontSize=60&fontColor=e0def4&animation=fadeIn&fontAlignY=40&desc=Platform%20%E2%80%A2%20Cloud%20%E2%80%A2%20Automation&descSize=18&descAlignY=62&descColor=a6accd" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=7F5AF0&center=true&vCenter=true&width=620&height=40&lines=%24+kubectl+apply+-f+libun.yaml;deployment%2Fdevops-engineer+created+%40+Ford;service%2Faws-gcp-kubernetes+configured;status%3A+Running+%E2%9C%94" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=7F5AF0&center=true&vCenter=true&width=620&height=40&lines=%24+kubectl+apply+-f+l1bun.yaml;deployment%2Fdevops-engineer+created;service%2Faws-gcp-kubernetes+configured;status%3A+Running+%E2%9C%94" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/libungaade/"><img src="https://img.shields.io/badge/-LinkedIn-1a1b27?style=for-the-badge&logo=linkedin&logoColor=7f5af0" /></a>
-  <a href="https://applywizz-libun-42685.vercel.app/"><img src="https://img.shields.io/badge/-Portfolio-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=7f5af0" /></a>
-  <a href="mailto:libungaade@gmail.com"><img src="https://img.shields.io/badge/-Email-1a1b27?style=for-the-badge&logo=maildotru&logoColor=7f5af0" /></a>
   <img src="https://komarev.com/ghpvc/?username=L1bun&label=VISITORS&color=1a1b27&style=for-the-badge&labelColor=7f5af0" />
 </p>
 
@@ -21,7 +18,7 @@
 
 ### `> whoami`
 
-I'm a **DevOps Engineer at Ford Motor Company** with 4+ years across **AWS and GCP**.
+I'm **L1bun**, a **DevOps Engineer** with 4+ years across **AWS and GCP**.
 
 I build the boring-but-critical stuff that lets teams ship fast: internal developer platforms, GitOps workflows, and CI/CD pipelines with security baked in.
 
