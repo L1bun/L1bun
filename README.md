@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a1b27,100:7f5af0&height=220&section=header&text=L1BUN&fontSize=60&fontColor=e0def4&animation=fadeIn&fontAlignY=40&desc=Platform%20%E2%80%A2%20Cloud%20%E2%80%A2%20Automation&descSize=18&descAlignY=62&descColor=a6accd" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:1a1b27,100:7f5af0&height=220&section=header&text=L1BUN&fontSize=60&fontColor=e0def4&animation=fadeIn&fontAlignY=40&desc=AI%20%E2%80%A2%20Platform%20%E2%80%A2%20Cloud%20%E2%80%A2%20Automation&descSize=18&descAlignY=62&descColor=a6accd" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=7F5AF0&center=true&vCenter=true&width=620&height=40&lines=%24+kubectl+apply+-f+l1bun.yaml;deployment%2Fdevops-engineer+created;service%2Faws-gcp-kubernetes+configured;status%3A+Running+%E2%9C%94" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=7F5AF0&center=true&vCenter=true&width=620&height=40&lines=%24+kubectl+apply+-f+l1bun.yaml;deployment%2Fai-devops-engineer+created;agents%2Brag+connected;status%3A+Running+%E2%9C%94" />
 </p>
 
 <p align="center">
@@ -18,15 +18,13 @@
 
 ### `> whoami`
 
-I'm **L1bun**, a **DevOps Engineer** with 4+ years across **AWS and GCP**.
+Hey, I'm **L1bun**. I've been doing DevOps for 4+ years across **AWS, Azure and GCP**, and lately a lot of my time goes into **AI automation**.
 
-I build the boring-but-critical stuff that lets teams ship fast: internal developer platforms, GitOps workflows, and CI/CD pipelines with security baked in.
+I like building the things that sit between the AI and the real world: agents, RAG over internal docs, and the APIs and MCP integrations that wire them into apps people already use. Underneath that I still run the platform side with Terraform, Kubernetes and GitOps.
 
 ```diff
 + AWS Certified DevOps Engineer – Professional
-+ Microsoft DevOps ............... Coursera
-+ IBM DevOps & Software Eng ...... Coursera
-+ DevOps Pro ..................... Coursera
++ AWS Certified AI Practitioner
 ```
 
 </td>
@@ -35,13 +33,14 @@ I build the boring-but-critical stuff that lets teams ship fast: internal develo
 ### `> focus.yaml`
 
 ```yaml
-building:   internal dev platforms
+building:   ai agents + rag
+wiring:     apis, mcp, webhooks
+checking:   evals, guardrails, token costs
 shipping:   gitops + ci/cd
-running:    kubernetes at scale
-securing:   devsecops pipelines
+running:    kubernetes (aks, eks, gke)
 watching:   prometheus + grafana
-motto:      "automate it twice,
-             never do it thrice"
+motto:      "if i do it twice,
+             i script it"
 ```
 
 </td>
@@ -54,15 +53,19 @@ motto:      "automate it twice,
 
 <table align="center">
 <tr>
-<td align="center" width="140"><sub><b>☁️ CLOUD</b></sub><br/><br/><img src="https://skillicons.dev/icons?i=aws,gcp&theme=dark" height="40" /></td>
+<td align="center" width="140"><sub><b>☁️ CLOUD</b></sub><br/><br/><img src="https://skillicons.dev/icons?i=aws,azure,gcp&theme=dark" height="40" /></td>
+<td align="center" width="140"><sub><b>🤖 AI</b></sub><br/><br/>
+<img src="https://img.shields.io/badge/Azure_OpenAI-1a1b27?style=flat-square&logo=openai&logoColor=white" /><br/>
+<img src="https://img.shields.io/badge/Amazon_Bedrock-1a1b27?style=flat-square&logo=amazonaws&logoColor=FF9900" /><br/>
+<img src="https://img.shields.io/badge/RAG_·_Agents_·_MCP-1a1b27?style=flat-square" />
+</td>
 <td align="center" width="140"><sub><b>📦 CONTAINERS</b></sub><br/><br/><img src="https://skillicons.dev/icons?i=docker,kubernetes&theme=dark" height="40" /></td>
 <td align="center" width="140"><sub><b>🏗️ IaC</b></sub><br/><br/><img src="https://skillicons.dev/icons?i=terraform,ansible&theme=dark" height="40" /></td>
-<td align="center" width="140"><sub><b>🔁 CI / CD</b></sub><br/><br/><img src="https://skillicons.dev/icons?i=githubactions,jenkins&theme=dark" height="40" /></td>
 </tr>
 <tr>
+<td align="center" width="140"><sub><b>🔁 CI / CD</b></sub><br/><br/><img src="https://skillicons.dev/icons?i=githubactions,jenkins,gitlab&theme=dark" height="40" /></td>
 <td align="center" width="140"><sub><b>📈 OBSERVE</b></sub><br/><br/><img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" height="40" /></td>
 <td align="center" width="140"><sub><b>💻 CODE</b></sub><br/><br/><img src="https://skillicons.dev/icons?i=python,go,bash&theme=dark" height="40" /></td>
-<td align="center" width="140"><sub><b>🐧 SYSTEMS</b></sub><br/><br/><img src="https://skillicons.dev/icons?i=linux,git,nginx&theme=dark" height="40" /></td>
 <td align="center" width="140"><sub><b>🧭 GITOPS</b></sub><br/><br/>
 <img src="https://img.shields.io/badge/Argo_CD-1a1b27?style=flat-square&logo=argo&logoColor=EF7B4D" /><br/>
 <img src="https://img.shields.io/badge/Helm-1a1b27?style=flat-square&logo=helm&logoColor=0F8BFF" />
